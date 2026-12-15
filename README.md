@@ -26,6 +26,7 @@ it with CSS (`content/content.css`).
 3. After a change, press the reload button on the extension card and refresh ChatGPT.
 
 Regenerate the icons and promo images with `python tools/make_icons.py` (needs Pillow).
+Regenerate the 1280×800 store screenshots (English and Turkish) with `.\tools\make_screenshots.ps1` (needs Chrome).
 
 ## Release
 

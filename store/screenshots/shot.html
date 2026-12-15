@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    width: 1280px; height: 800px; overflow: hidden; color: #fff;
+    font: 18px/1.45 "Segoe UI", system-ui, sans-serif;
+    background: linear-gradient(135deg, #10a37f 0%, #0b5e4c 100%);
+    display: flex; flex-direction: column; padding: 56px 64px;
+  }
+  h1 { font-size: 46px; line-height: 1.15; font-weight: 700; letter-spacing: -.5px; }
+  .sub { font-size: 21px; color: #d9f3ea; margin-top: 12px; max-width: 900px; }
+  .stage { flex: 1; display: flex; gap: 36px; align-items: center; justify-content: center; margin-top: 36px; }
+
+  /* schematic browser window */
+  .win { background: #fff; border-radius: 14px; box-shadow: 0 24px 60px #0005; overflow: hidden; display: flex; flex-direction: column; }
+  .bar { height: 30px; background: #eef1f0; display: flex; gap: 7px; align-items: center; padding: 0 12px; flex: none; }
+  .bar i { width: 11px; height: 11px; border-radius: 50%; background: #cfd6d3; }
+  .body { flex: 1; display: flex; min-height: 0; }
+  .side { width: 18%; background: #f4f6f5; padding: 14px 10px; display: grid; align-content: start; gap: 9px; }
+  .side b { height: 8px; border-radius: 4px; background: #dde3e0; }
+  .main { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 16px 0 14px; min-width: 0; }
+  .col { width: var(--col); display: flex; flex-direction: column; gap: 10px; flex: 1; min-height: 0; transition: none; }
+  .msg { display: grid; gap: 6px; }
+  .msg b { height: 7px; border-radius: 4px; background: #c9d1ce; }
+  .user { align-self: flex-end; width: 55%; background: #eef1f0; border-radius: 12px; padding: 9px; }
+  .code { background: #1f2624; border-radius: 9px; padding: 10px; display: grid; gap: 6px; }
+  .code b { height: 6px; border-radius: 3px; background: #4b5d57; }
+  .code b:nth-child(3n+2) { background: #10a37f; }
+  .input { margin-top: auto; border: 2px solid #10a37f; border-radius: 14px; padding: 9px 12px; display: grid; gap: 6px; align-content: start; flex: none; }
+  .input b { height: 6px; border-radius: 3px; background: #b9c4c0; }
+  .label { text-align: center; font-weight: 650; font-size: 19px; margin-top: 14px; }
+  .label.dim { color: #cfe9e0; font-weight: 500; }
+  .tag { display: inline-block; background: #fff; color: #0b5e4c; border-radius: 99px; padding: 2px 12px; font-size: 15px; margin-left: 6px; }
+
+  .popup { width: 300px; height: 276px; border: 0; border-radius: 14px; box-shadow: 0 24px 60px #0006; background: #fff; transform-origin: center; flex: none; }
+  ul { list-style: none; padding: 0; display: grid; gap: 14px; font-size: 21px; }
+  li::before { content: "✓"; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #fff3; margin-right: 12px; font-weight: 700; }
+</style>
+</head>
+<body>
+<h1 id="title"></h1>
+<p class="sub" id="sub"></p>
+<div class="stage" id="stage"></div>
+
+<script>
+const TEXT = {
+  en: {
+    t1: 'Use the full width of your screen', s1: 'ChatGPT keeps conversations in a narrow column. Widen it to fit long answers, code and tables.',
+    before: 'Before', after: 'With Editor Expander',
+    t2: 'A message box that grows with your prompt', s2: 'Write long prompts comfortably. The editor can grow up to 80% of your screen height.',
+    t3: 'Simple controls, instant changes', s3: 'Two sliders and an on/off switch. No page reload, settings sync across your devices.',
+    f: ['Chat width 50–100%', 'Message box up to 80% of screen', 'One-click on/off', '26 languages · light & dark', 'No data collected'],
+  },
+  tr: {
+    t1: 'Ekranınızın tüm genişliğini kullanın', s1: 'ChatGPT sohbetleri dar bir sütunda gösterir. Uzun yanıtlar, kodlar ve tablolar için genişletin.',
+    before: 'Önce', after: 'Editor Expander ile',
+    t2: 'İsteminizle birlikte büyüyen mesaj kutusu', s2: 'Uzun istemleri rahatça yazın. Editör ekran yüksekliğinin %80\'ine kadar büyüyebilir.',
+    t3: 'Basit ayarlar, anında değişiklik', s3: 'İki kaydırıcı ve bir aç/kapat düğmesi. Sayfa yenilemeye gerek yok, ayarlar cihazlarınız arasında eşitlenir.',
+    f: ['Sohbet genişliği %50–100', 'Ekranın %80\'ine kadar mesaj kutusu', 'Tek tıkla aç/kapat', '26 dil · açık ve koyu tema', 'Hiçbir veri toplanmaz'],
+  },
+};
+
+class ShotRenderer {
+  constructor(params) {
+    this.lang = params.get('lang') || 'en';
+    this.n = Number(params.get('shot') || 1);
+    this.t = TEXT[this.lang];
+    this.stage = document.getElementById('stage');
+  }
+
+  lines(n, widths) {
+    return Array.from({ length: n }, (_, i) => `<b style="width:${widths[i % widths.length]}%"></b>`).join('');
+  }
+
+  window({ w, h, col, inputLines = 1, code = true }) {
+    const thread = `
+      <div class="user msg">${this.lines(2, [100, 70])}</div>
+      <div class="msg">${this.lines(4, [100, 96, 88, 60])}</div>
+      ${code ? `<div class="code">${this.lines(6, [70, 92, 55, 80, 98, 40])}</div>` : ''}
+      <div class="msg">${this.lines(3, [100, 90, 45])}</div>`;
+    return `<div class="win" style="width:${w}px;height:${h}px">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <div class="body"><div class="side">${this.lines(7, [90, 70, 80, 60, 85, 75, 65])}</div>
+        <div class="main"><div class="col" style="--col:${col}%">${thread}
+          <div class="input">${this.lines(inputLines, [96, 100, 88, 94, 70, 99, 85, 60])}</div>
+        </div></div></div></div>`;
+  }
+
+  popup(scale, width = 90, height = 40) {
+    return `<iframe class="popup" style="transform:scale(${scale})" src="popup-frame.html?lang=${this.lang}&width=${width}&height=${height}"></iframe>`;
+  }
+
+  render() {
+    const { t } = this;
+    document.documentElement.lang = this.lang;
+    document.getElementById('title').textContent = t[`t${this.n}`];
+    document.getElementById('sub').textContent = t[`s${this.n}`];
+    const scenes = {
+      1: () => `<div>${this.window({ w: 560, h: 450, col: 52 })}<p class="label dim">${t.before}</p></div>
+                <div>${this.window({ w: 560, h: 450, col: 94 })}<p class="label">${t.after} <span class="tag">95%</span></p></div>`,
+      2: () => `${this.window({ w: 760, h: 520, col: 90, inputLines: 8, code: false })}<div style="width:330px;display:grid;place-items:center">${this.popup(1.1, 90, 70)}</div>`,
+      3: () => `<div style="width:520px;display:grid;place-items:center">${this.popup(1.6)}</div><ul>${t.f.map((x) => `<li>${x}</li>`).join('')}</ul>`,
+    };
+    this.stage.innerHTML = scenes[this.n]();
+  }
+}
+
+new ShotRenderer(new URLSearchParams(location.search)).render();
+</script>
+</body>
+</html>
