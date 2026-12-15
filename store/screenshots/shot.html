@@ -33,11 +33,11 @@
   .input b { height: 6px; border-radius: 3px; background: #b9c4c0; }
   .label { text-align: center; font-weight: 650; font-size: 19px; margin-top: 14px; }
   .label.dim { color: #cfe9e0; font-weight: 500; }
-  .tag { display: inline-block; background: #fff; color: #0b5e4c; border-radius: 99px; padding: 2px 12px; font-size: 15px; margin-left: 6px; }
+  .tag { display: inline-block; background: #fff; color: #0b5e4c; border-radius: 99px; padding: 2px 12px; font-size: 15px; margin-inline-start: 6px; }
 
   .popup { width: 300px; height: 276px; border: 0; border-radius: 14px; box-shadow: 0 24px 60px #0006; background: #fff; transform-origin: center; flex: none; }
   ul { list-style: none; padding: 0; display: grid; gap: 14px; font-size: 21px; }
-  li::before { content: "✓"; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #fff3; margin-right: 12px; font-weight: 700; }
+  li::before { content: "✓"; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #fff3; margin-inline-end: 12px; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -45,23 +45,10 @@
 <p class="sub" id="sub"></p>
 <div class="stage" id="stage"></div>
 
+<script src="texts.js"></script>
 <script>
-const TEXT = {
-  en: {
-    t1: 'Use the full width of your screen', s1: 'ChatGPT keeps conversations in a narrow column. Widen it to fit long answers, code and tables.',
-    before: 'Before', after: 'With Editor Expander',
-    t2: 'A message box that grows with your prompt', s2: 'Write long prompts comfortably. The editor can grow up to 80% of your screen height.',
-    t3: 'Simple controls, instant changes', s3: 'Two sliders and an on/off switch. No page reload, settings sync across your devices.',
-    f: ['Chat width 50–100%', 'Message box up to 80% of screen', 'One-click on/off', '26 languages · light & dark', 'No data collected'],
-  },
-  tr: {
-    t1: 'Ekranınızın tüm genişliğini kullanın', s1: 'ChatGPT sohbetleri dar bir sütunda gösterir. Uzun yanıtlar, kodlar ve tablolar için genişletin.',
-    before: 'Önce', after: 'Editor Expander ile',
-    t2: 'İsteminizle birlikte büyüyen mesaj kutusu', s2: 'Uzun istemleri rahatça yazın. Editör ekran yüksekliğinin %80\'ine kadar büyüyebilir.',
-    t3: 'Basit ayarlar, anında değişiklik', s3: 'İki kaydırıcı ve bir aç/kapat düğmesi. Sayfa yenilemeye gerek yok, ayarlar cihazlarınız arasında eşitlenir.',
-    f: ['Sohbet genişliği %50–100', 'Ekranın %80\'ine kadar mesaj kutusu', 'Tek tıkla aç/kapat', '26 dil · açık ve koyu tema', 'Hiçbir veri toplanmaz'],
-  },
-};
+const KEYS = ['t1', 's1', 'before', 'after', 't2', 's2', 't3', 's3', 'f'];
+const TEXT = Object.fromEntries(Object.entries(TEXTS).map(([l, v]) => [l, Object.fromEntries(KEYS.map((k, i) => [k, v[i]]))]));
 
 class ShotRenderer {
   constructor(params) {
@@ -96,6 +83,7 @@ class ShotRenderer {
   render() {
     const { t } = this;
     document.documentElement.lang = this.lang;
+    document.documentElement.dir = RTL.includes(this.lang) ? 'rtl' : 'ltr';
     document.getElementById('title').textContent = t[`t${this.n}`];
     document.getElementById('sub').textContent = t[`s${this.n}`];
     const scenes = {
@@ -108,6 +96,9 @@ class ShotRenderer {
   }
 }
 
+addEventListener('message', (e) => {
+  for (const f of document.querySelectorAll('.popup')) f.style.height = `${e.data.popupHeight}px`;
+});
 new ShotRenderer(new URLSearchParams(location.search)).render();
 </script>
 </body>

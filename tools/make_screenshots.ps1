@@ -1,10 +1,10 @@
-# Renders the 1280x800 Chrome Web Store screenshots into store/screenshots/<lang>/ with headless Chrome.
+# Renders the 1280x800 Chrome Web Store screenshots into store/screenshots/<lang>/ for every locale with headless Chrome.
 $root = Split-Path $PSScriptRoot -Parent
 $chrome = "$env:ProgramFiles\Google\Chrome\Application\chrome.exe"
 $page = ([Uri]"$root\store\screenshots\shot.html").AbsoluteUri
 $profileDir = Join-Path $env:TEMP "gee-shots-profile"
 
-foreach ($lang in 'en', 'tr') {
+foreach ($lang in (Get-ChildItem "$root\_locales" -Directory).Name) {
   $out = New-Item -ItemType Directory -Force "$root\store\screenshots\$lang"
   foreach ($n in 1..3) {
     $file = "$out\screenshot-$n.png"
