@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Verbreitert den ChatGPT-Chatbereich und vergrößert das Eingabefeld. Breite und Editorhöhe per Schieberegler einstellen."
+  },
+  "enabled": {
+    "message": "Aktiv"
+  },
+  "chatWidth": {
+    "message": "Chatbreite"
+  },
+  "editorHeight": {
+    "message": "Höhe des Eingabefelds"
+  },
+  "reset": {
+    "message": "Zurücksetzen"
+  },
+  "hint": {
+    "message": "Änderungen gelten sofort auf chatgpt.com."
+  },
+  "rate": {
+    "message": "Bewerten"
+  }
+}

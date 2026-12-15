@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Élargissez la zone de discussion de ChatGPT et agrandissez la zone de saisie. Réglez largeur et hauteur avec des curseurs."
+  },
+  "enabled": {
+    "message": "Activé"
+  },
+  "chatWidth": {
+    "message": "Largeur du chat"
+  },
+  "editorHeight": {
+    "message": "Hauteur de la zone de saisie"
+  },
+  "reset": {
+    "message": "Réinitialiser"
+  },
+  "hint": {
+    "message": "Les changements s'appliquent immédiatement sur chatgpt.com."
+  },
+  "rate": {
+    "message": "Évaluer"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Maakt het chatgebied van ChatGPT breder en het invoervak groter. Stel breedte en editorhoogte in met schuifregelaars."
+  },
+  "enabled": {
+    "message": "Ingeschakeld"
+  },
+  "chatWidth": {
+    "message": "Chatbreedte"
+  },
+  "editorHeight": {
+    "message": "Hoogte invoervak"
+  },
+  "reset": {
+    "message": "Herstellen"
+  },
+  "hint": {
+    "message": "Wijzigingen worden direct toegepast op chatgpt.com."
+  },
+  "rate": {
+    "message": "Beoordelen"
+  }
+}

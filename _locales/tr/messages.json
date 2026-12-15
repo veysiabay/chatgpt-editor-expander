@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "ChatGPT sohbet alanını genişletin ve mesaj kutusunu büyütün. Genişlik ve editör yüksekliğini kaydırıcılarla ayarlayın."
+  },
+  "enabled": {
+    "message": "Etkin"
+  },
+  "chatWidth": {
+    "message": "Sohbet genişliği"
+  },
+  "editorHeight": {
+    "message": "Mesaj kutusu yüksekliği"
+  },
+  "reset": {
+    "message": "Sıfırla"
+  },
+  "hint": {
+    "message": "Değişiklikler chatgpt.com'da anında uygulanır."
+  },
+  "rate": {
+    "message": "Değerlendir"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
+  "extDesc": {
+    "message": "Widen ChatGPT's chat area and enlarge the message box. Adjust width and editor height with simple sliders."
+  },
+  "enabled": {
+    "message": "Enabled"
+  },
+  "chatWidth": {
+    "message": "Chat width"
+  },
+  "editorHeight": {
+    "message": "Message box height"
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "hint": {
+    "message": "Changes apply instantly on chatgpt.com."
+  },
+  "rate": {
+    "message": "Rate"
+  }
+}

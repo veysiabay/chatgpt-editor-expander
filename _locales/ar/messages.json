@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "يوسّع منطقة الدردشة في ChatGPT ويكبّر مربع الرسائل. اضبط العرض وارتفاع المحرر بأشرطة تمرير بسيطة."
+  },
+  "enabled": {
+    "message": "مفعّل"
+  },
+  "chatWidth": {
+    "message": "عرض الدردشة"
+  },
+  "editorHeight": {
+    "message": "ارتفاع مربع الرسالة"
+  },
+  "reset": {
+    "message": "إعادة تعيين"
+  },
+  "hint": {
+    "message": "تُطبَّق التغييرات فورًا على chatgpt.com."
+  },
+  "rate": {
+    "message": "قيّم"
+  }
+}

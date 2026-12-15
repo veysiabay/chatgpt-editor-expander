@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Perlebar area obrolan ChatGPT dan perbesar kotak pesan. Atur lebar dan tinggi editor dengan penggeser."
+  },
+  "enabled": {
+    "message": "Aktif"
+  },
+  "chatWidth": {
+    "message": "Lebar obrolan"
+  },
+  "editorHeight": {
+    "message": "Tinggi kotak pesan"
+  },
+  "reset": {
+    "message": "Atur ulang"
+  },
+  "hint": {
+    "message": "Perubahan langsung diterapkan di chatgpt.com."
+  },
+  "rate": {
+    "message": "Beri nilai"
+  }
+}

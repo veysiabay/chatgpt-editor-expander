@@ -1,0 +1,4 @@
+html.gee-on [data-gee-w="1"] { max-width: max(var(--gee-orig, 0px), var(--gee-width, 90%)) !important; }
+html.gee-on [data-gee-w="2"] { max-width: none !important; }
+html.gee-on [data-gee-h="1"] { max-height: var(--gee-height, 40vh) !important; }
+html.gee-on [data-gee-h="2"] { max-height: none !important; }

@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Allarga l'area di chat di ChatGPT e ingrandisci la casella di testo. Regola larghezza e altezza dell'editor con i cursori."
+  },
+  "enabled": {
+    "message": "Attivo"
+  },
+  "chatWidth": {
+    "message": "Larghezza chat"
+  },
+  "editorHeight": {
+    "message": "Altezza casella di testo"
+  },
+  "reset": {
+    "message": "Ripristina"
+  },
+  "hint": {
+    "message": "Le modifiche si applicano subito su chatgpt.com."
+  },
+  "rate": {
+    "message": "Valuta"
+  }
+}

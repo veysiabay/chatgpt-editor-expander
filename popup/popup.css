@@ -1,0 +1,45 @@
+:root {
+  --bg: #ffffff; --card: #f4f6f5; --text: #17201d; --muted: #5d6b66;
+  --accent: #10a37f; --accent-dark: #0b5e4c; --track: #d5dcd9;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1b1f1e; --card: #262b29; --text: #eef3f1; --muted: #9aa8a3; --track: #3a423f; }
+}
+* { box-sizing: border-box; margin: 0; }
+body {
+  width: 300px; padding: 14px; background: var(--bg); color: var(--text);
+  font: 13px/1.4 system-ui, "Segoe UI", sans-serif;
+}
+header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+header img { width: 32px; height: 32px; }
+h1 { flex: 1; font-size: 14px; font-weight: 650; }
+
+.switch { position: relative; width: 40px; height: 22px; flex: none; cursor: pointer; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.switch span { position: absolute; inset: 0; background: var(--track); border-radius: 22px; transition: .2s; }
+.switch span::before {
+  content: ""; position: absolute; width: 16px; height: 16px; inset-block-start: 3px; inset-inline-start: 3px;
+  background: #fff; border-radius: 50%; transition: .2s; box-shadow: 0 1px 2px #0003;
+}
+.switch input:checked + span { background: var(--accent); }
+.switch input:checked + span::before { translate: 18px; }
+:dir(rtl) .switch input:checked + span::before { translate: -18px; }
+.switch input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+main { display: grid; gap: 8px; transition: opacity .2s; }
+body.off main { opacity: .45; pointer-events: none; }
+.card { background: var(--card); border-radius: 10px; padding: 10px 12px; }
+.row { display: flex; justify-content: space-between; margin-bottom: 6px; font-weight: 550; }
+output { color: var(--accent); font-variant-numeric: tabular-nums; }
+input[type=range] { width: 100%; accent-color: var(--accent); }
+.hint { color: var(--muted); font-size: 12px; }
+
+footer { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
+button {
+  border: 1px solid var(--track); background: transparent; color: var(--text);
+  padding: 5px 12px; border-radius: 8px; cursor: pointer; font: inherit;
+}
+button:hover { border-color: var(--accent); }
+a { color: var(--accent); text-decoration: none; font-weight: 550; }
+a:hover { text-decoration: underline; }

@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Poszerza obszar czatu ChatGPT i powiększa pole wiadomości. Szerokość i wysokość edytora ustawisz suwakami."
+  },
+  "enabled": {
+    "message": "Włączone"
+  },
+  "chatWidth": {
+    "message": "Szerokość czatu"
+  },
+  "editorHeight": {
+    "message": "Wysokość pola wiadomości"
+  },
+  "reset": {
+    "message": "Resetuj"
+  },
+  "hint": {
+    "message": "Zmiany działają od razu na chatgpt.com."
+  },
+  "rate": {
+    "message": "Oceń"
+  }
+}

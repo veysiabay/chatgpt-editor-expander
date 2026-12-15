@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Lărgește zona de chat ChatGPT și mărește caseta de mesaj. Ajustează lățimea și înălțimea editorului cu glisoare."
+  },
+  "enabled": {
+    "message": "Activat"
+  },
+  "chatWidth": {
+    "message": "Lățimea chatului"
+  },
+  "editorHeight": {
+    "message": "Înălțimea casetei de mesaj"
+  },
+  "reset": {
+    "message": "Resetează"
+  },
+  "hint": {
+    "message": "Modificările se aplică imediat pe chatgpt.com."
+  },
+  "rate": {
+    "message": "Evaluează"
+  }
+}

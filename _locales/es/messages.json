@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Amplía el área de chat de ChatGPT y agranda el cuadro de mensaje. Ajusta ancho y altura del editor con controles deslizantes."
+  },
+  "enabled": {
+    "message": "Activado"
+  },
+  "chatWidth": {
+    "message": "Ancho del chat"
+  },
+  "editorHeight": {
+    "message": "Altura del cuadro de mensaje"
+  },
+  "reset": {
+    "message": "Restablecer"
+  },
+  "hint": {
+    "message": "Los cambios se aplican al instante en chatgpt.com."
+  },
+  "rate": {
+    "message": "Valorar"
+  }
+}

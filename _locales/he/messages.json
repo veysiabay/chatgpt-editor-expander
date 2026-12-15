@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "מרחיב את אזור הצ׳אט של ChatGPT ומגדיל את תיבת ההודעה. כוונון רוחב וגובה העורך באמצעות מחוונים."
+  },
+  "enabled": {
+    "message": "פעיל"
+  },
+  "chatWidth": {
+    "message": "רוחב הצ׳אט"
+  },
+  "editorHeight": {
+    "message": "גובה תיבת ההודעה"
+  },
+  "reset": {
+    "message": "איפוס"
+  },
+  "hint": {
+    "message": "השינויים חלים מיד ב-chatgpt.com."
+  },
+  "rate": {
+    "message": "דרגו"
+  }
+}

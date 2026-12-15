@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Breddar ChatGPT:s chattyta och förstorar meddelanderutan. Justera bredd och redigerarhöjd med reglage."
+  },
+  "enabled": {
+    "message": "Aktiverad"
+  },
+  "chatWidth": {
+    "message": "Chattbredd"
+  },
+  "editorHeight": {
+    "message": "Höjd på meddelanderutan"
+  },
+  "reset": {
+    "message": "Återställ"
+  },
+  "hint": {
+    "message": "Ändringar gäller direkt på chatgpt.com."
+  },
+  "rate": {
+    "message": "Betygsätt"
+  }
+}

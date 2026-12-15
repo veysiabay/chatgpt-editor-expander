@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Mở rộng khung trò chuyện ChatGPT và phóng to ô nhập tin nhắn. Điều chỉnh độ rộng và chiều cao ô soạn thảo bằng thanh trượt."
+  },
+  "enabled": {
+    "message": "Bật"
+  },
+  "chatWidth": {
+    "message": "Độ rộng khung chat"
+  },
+  "editorHeight": {
+    "message": "Chiều cao ô nhập"
+  },
+  "reset": {
+    "message": "Đặt lại"
+  },
+  "hint": {
+    "message": "Thay đổi được áp dụng ngay trên chatgpt.com."
+  },
+  "rate": {
+    "message": "Đánh giá"
+  }
+}

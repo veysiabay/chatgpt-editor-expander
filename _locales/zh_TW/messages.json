@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "加寬 ChatGPT 聊天區域並放大輸入框。可透過滑桿調整寬度與編輯器高度。"
+  },
+  "enabled": {
+    "message": "啟用"
+  },
+  "chatWidth": {
+    "message": "聊天寬度"
+  },
+  "editorHeight": {
+    "message": "輸入框高度"
+  },
+  "reset": {
+    "message": "重設"
+  },
+  "hint": {
+    "message": "變更會立即套用到 chatgpt.com。"
+  },
+  "rate": {
+    "message": "評分"
+  }
+}

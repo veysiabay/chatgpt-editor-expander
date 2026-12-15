@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Rozšíří oblast chatu ChatGPT a zvětší pole pro zprávu. Šířku a výšku editoru nastavíte posuvníky."
+  },
+  "enabled": {
+    "message": "Zapnuto"
+  },
+  "chatWidth": {
+    "message": "Šířka chatu"
+  },
+  "editorHeight": {
+    "message": "Výška pole zprávy"
+  },
+  "reset": {
+    "message": "Obnovit"
+  },
+  "hint": {
+    "message": "Změny se na chatgpt.com projeví okamžitě."
+  },
+  "rate": {
+    "message": "Ohodnotit"
+  }
+}

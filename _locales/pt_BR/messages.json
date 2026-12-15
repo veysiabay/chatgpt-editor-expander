@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "Amplie a área de conversa do ChatGPT e aumente a caixa de mensagem. Ajuste largura e altura do editor com controles deslizantes."
+  },
+  "enabled": {
+    "message": "Ativado"
+  },
+  "chatWidth": {
+    "message": "Largura do chat"
+  },
+  "editorHeight": {
+    "message": "Altura da caixa de mensagem"
+  },
+  "reset": {
+    "message": "Redefinir"
+  },
+  "hint": {
+    "message": "As alterações são aplicadas na hora no chatgpt.com."
+  },
+  "rate": {
+    "message": "Avaliar"
+  }
+}

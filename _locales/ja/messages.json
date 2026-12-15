@@ -1,0 +1,23 @@
+{
+  "extDesc": {
+    "message": "ChatGPTのチャット領域を広げ、入力欄を大きくします。幅とエディターの高さをスライダーで調整できます。"
+  },
+  "enabled": {
+    "message": "有効"
+  },
+  "chatWidth": {
+    "message": "チャットの幅"
+  },
+  "editorHeight": {
+    "message": "入力欄の高さ"
+  },
+  "reset": {
+    "message": "リセット"
+  },
+  "hint": {
+    "message": "変更は chatgpt.com にすぐ反映されます。"
+  },
+  "rate": {
+    "message": "評価する"
+  }
+}
