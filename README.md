@@ -2,7 +2,7 @@
 
 A Chrome extension that widens ChatGPT's conversation area and lets the message box grow taller.
 
-[Chrome Web Store](https://chromewebstore.google.com/detail/nabnpijabhbfhhjlfifakpoeknphmnlp)
+[Chrome Web Store](https://chromewebstore.google.com/detail/nabnpijabhbfhhjlfifakpoeknphmnlp) · [Privacy Policy](PRIVACY.md)
 
 ## Features
 
