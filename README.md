@@ -43,14 +43,13 @@ Store texts are in `store/LISTING.md`.
 
 1. In [Google Cloud Console](https://console.cloud.google.com/) create a project and enable **Chrome Web Store API**.
 2. **OAuth consent screen:** External, fill in app name and emails, add your own Google account under **Test users**.
-3. **Credentials → Create credentials → OAuth client ID → Web application**, with authorized redirect URI
-   `https://developers.google.com/oauthplayground`.
-4. Open the [OAuth Playground](https://developers.google.com/oauthplayground), click the gear icon, tick
-   **Use your own OAuth credentials** and enter the client ID and secret. Authorize the scope
-   `https://www.googleapis.com/auth/chromewebstore` with the account that owns the extension, then
-   **Exchange authorization code for tokens** and copy the refresh token.
-5. Copy the **Publisher ID** from the Developer Dashboard (Account / Publisher settings).
-6. Copy `.cws.env.example` to `.cws.env` and fill in the four values. `.cws.env` is git-ignored.
+3. **Clients → Create client → Desktop app**, then **Download JSON** and save it as `client_secret.json`
+   in the repo root (git-ignored).
+4. Put the **Publisher ID** (the UUID in the Developer Dashboard URL) into `.cws.env` as `CWS_PUBLISHER_ID`
+   (start from `.cws.env.example`).
+5. Run `python tools/cws.py auth` and allow access in the browser. Client ID, secret and refresh token are
+   written to `.cws.env`. While the OAuth app is in "Testing" mode Google expires the refresh token after
+   7 days; run `auth` again when that happens.
 
 The publisher account needs 2-step verification.
 
