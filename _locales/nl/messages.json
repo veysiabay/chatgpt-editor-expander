@@ -1,4 +1,7 @@
 {
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
   "extDesc": {
     "message": "Maakt het chatgebied van ChatGPT breder en het invoervak groter. Stel breedte en editorhoogte in met schuifregelaars."
   },

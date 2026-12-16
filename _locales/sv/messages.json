@@ -1,4 +1,7 @@
 {
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
   "extDesc": {
     "message": "Breddar ChatGPT:s chattyta och förstorar meddelanderutan. Justera bredd och redigerarhöjd med reglage."
   },

@@ -1,4 +1,7 @@
 {
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
   "extDesc": {
     "message": "يوسّع منطقة الدردشة في ChatGPT ويكبّر مربع الرسائل. اضبط العرض وارتفاع المحرر بأشرطة تمرير بسيطة."
   },

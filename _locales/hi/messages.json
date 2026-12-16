@@ -1,4 +1,7 @@
 {
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
   "extDesc": {
     "message": "ChatGPT के चैट क्षेत्र को चौड़ा और संदेश बॉक्स को बड़ा करें। स्लाइडर से चौड़ाई और एडिटर की ऊँचाई समायोजित करें।"
   },

@@ -1,4 +1,7 @@
 {
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
   "extDesc": {
     "message": "ناحیه گفتگوی ChatGPT را عریض‌تر و کادر پیام را بزرگ‌تر می‌کند. عرض و ارتفاع ویرایشگر را با لغزنده‌ها تنظیم کنید."
   },

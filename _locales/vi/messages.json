@@ -1,4 +1,7 @@
 {
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
   "extDesc": {
     "message": "Mở rộng khung trò chuyện ChatGPT và phóng to ô nhập tin nhắn. Điều chỉnh độ rộng và chiều cao ô soạn thảo bằng thanh trượt."
   },

@@ -1,4 +1,7 @@
 {
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
   "extDesc": {
     "message": "Расширяет область чата ChatGPT и увеличивает поле ввода. Ширина и высота редактора настраиваются ползунками."
   },

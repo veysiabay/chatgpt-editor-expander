@@ -1,4 +1,7 @@
 {
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
   "extDesc": {
     "message": "Rozšíří oblast chatu ChatGPT a zvětší pole pro zprávu. Šířku a výšku editoru nastavíte posuvníky."
   },

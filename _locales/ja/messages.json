@@ -1,4 +1,7 @@
 {
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
   "extDesc": {
     "message": "ChatGPTのチャット領域を広げ、入力欄を大きくします。幅とエディターの高さをスライダーで調整できます。"
   },

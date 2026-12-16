@@ -1,4 +1,7 @@
 {
+  "extName": {
+    "message": "ChatGPT Editor Expander"
+  },
   "extDesc": {
     "message": "Perlebar area obrolan ChatGPT dan perbesar kotak pesan. Atur lebar dan tinggi editor dengan penggeser."
   },
