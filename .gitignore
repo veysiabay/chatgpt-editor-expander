@@ -2,3 +2,4 @@ dist/
 *.crx
 *.pem
 .cws.env
+client_secret*.json

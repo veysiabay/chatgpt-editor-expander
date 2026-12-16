@@ -1,6 +1,7 @@
 """Chrome Web Store release tool (API v2, standard library only).
 
 Usage:
+  python tools/cws.py auth                 one-time Google login (needs client_secret.json)
   python tools/cws.py pack                 build dist/chatgpt-editor-expander-<version>.zip
   python tools/cws.py status               show review / publish state
   python tools/cws.py upload               pack and upload the current version
@@ -125,6 +126,66 @@ class WebStoreClient:
                           content_type="application/json")
 
 
+class OAuthSetup:
+    """One-time login: Desktop OAuth client JSON -> refresh token, saved to .cws.env (values are never printed)."""
+
+    SCOPE = "https://www.googleapis.com/auth/chromewebstore"
+
+    def __init__(self, client_file=ROOT / "client_secret.json", env_file=ROOT / ".cws.env"):
+        data = json.loads(client_file.read_text(encoding="utf-8"))
+        info = data.get("installed") or data["web"]
+        self.client_id, self.client_secret = info["client_id"], info["client_secret"]
+        self.env_file = env_file
+
+    def run(self):
+        import http.server
+        import secrets
+        import webbrowser
+
+        state, result = secrets.token_urlsafe(16), {}
+
+        class Handler(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                result.update(urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query))
+                self.send_response(200)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.end_headers()
+                self.wfile.write("<h2>OK - you can close this tab.</h2>".encode())
+
+            def log_message(self, *args):
+                pass
+
+        server = http.server.HTTPServer(("127.0.0.1", 0), Handler)
+        redirect = f"http://127.0.0.1:{server.server_port}"
+        url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
+            "client_id": self.client_id, "redirect_uri": redirect, "response_type": "code",
+            "scope": self.SCOPE, "access_type": "offline", "prompt": "consent", "state": state,
+        })
+        print("Opening Google sign-in in your browser. If it does not open, visit:\n" + url)
+        webbrowser.open(url)
+        while "code" not in result and "error" not in result:
+            server.handle_request()
+        if result.get("state", [""])[0] != state or "code" not in result:
+            sys.exit(f"Authorization failed: {result.get('error', ['state mismatch'])[0]}")
+        body = urllib.parse.urlencode({
+            "code": result["code"][0], "client_id": self.client_id, "client_secret": self.client_secret,
+            "redirect_uri": redirect, "grant_type": "authorization_code",
+        }).encode()
+        with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=body)) as res:
+            token = json.loads(res.read())
+        if "refresh_token" not in token:
+            sys.exit("No refresh token returned; run auth again.")
+        self.save(CWS_CLIENT_ID=self.client_id, CWS_CLIENT_SECRET=self.client_secret, CWS_REFRESH_TOKEN=token["refresh_token"])
+        print(f"Saved credentials to {self.env_file.name}")
+
+    def save(self, **values):
+        lines = self.env_file.read_text(encoding="utf-8").splitlines() if self.env_file.exists() else []
+        keys = {line.partition("=")[0].strip() for line in lines}
+        lines = [f"{k}={values[k]}" if k in values else line for line in lines for k in [line.partition("=")[0].strip()]]
+        lines += [f"{k}={v}" for k, v in values.items() if k not in keys]
+        self.env_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 class ReleaseCli:
     def __init__(self):
         self.ext = Extension()
@@ -135,6 +196,9 @@ class ReleaseCli:
         if not action:
             sys.exit(__doc__)
         action(*argv[1:])
+
+    def cmd_auth(self):
+        OAuthSetup().run()
 
     def cmd_pack(self):
         print(self.ext.pack())
