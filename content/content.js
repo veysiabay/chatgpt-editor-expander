@@ -7,7 +7,7 @@
  */
 class EditorExpander {
   static DEFAULTS = { enabled: true, width: 90, height: 40 };
-  static INPUT = '#prompt-textarea, #mobile-composer-prompt, form textarea, form [contenteditable="true"]';
+  static INPUT = '#prompt-textarea, #mobile-composer-prompt, form textarea, form [role="textbox"], form [contenteditable]:not([contenteditable="false"])';
   static SKIP = 'nav, aside, header, [role="dialog"], [role="menu"], [role="tooltip"]';
 
   constructor() {
@@ -46,7 +46,7 @@ class EditorExpander {
 
   scan() {
     if (this.needsReset) this.reset();
-    const input = document.querySelector(EditorExpander.INPUT);
+    const input = [...document.querySelectorAll(EditorExpander.INPUT)].find((el) => el.offsetParent !== null);
     if (input) {
       this.learnColumns(input);
       this.markEditor(input);
