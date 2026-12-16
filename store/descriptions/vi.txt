@@ -1,0 +1,17 @@
+Tận dụng toàn bộ chiều rộng màn hình
+ChatGPT hiển thị cuộc trò chuyện trong một cột hẹp. Hãy mở rộng để xem câu trả lời dài, mã và bảng.
+
+Ô nhập lớn dần theo câu lệnh của bạn
+Viết câu lệnh dài thoải mái. Trình soạn thảo có thể cao tới 80% màn hình.
+
+Điều khiển đơn giản, thay đổi tức thì
+Hai thanh trượt và một công tắc bật/tắt. Không cần tải lại trang, cài đặt được đồng bộ giữa các thiết bị.
+
+✓ Độ rộng khung chat 50–100%
+✓ Ô nhập tới 80% màn hình
+✓ Bật/tắt bằng một cú nhấp
+✓ 26 ngôn ngữ · giao diện sáng và tối
+✓ Không thu thập dữ liệu
+
+Quyền riêng tư: chỉ cài đặt của bạn được lưu trong Chrome. Cuộc trò chuyện của bạn không bao giờ bị đọc, thu thập hay gửi đi.
+Không liên kết với OpenAI.

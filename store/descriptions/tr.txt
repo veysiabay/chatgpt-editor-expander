@@ -1,0 +1,17 @@
+Ekranınızın tüm genişliğini kullanın
+ChatGPT sohbetleri dar bir sütunda gösterir. Uzun yanıtlar, kodlar ve tablolar için genişletin.
+
+İsteminizle birlikte büyüyen mesaj kutusu
+Uzun istemleri rahatça yazın. Editör ekran yüksekliğinin %80'ine kadar büyüyebilir.
+
+Basit ayarlar, anında değişiklik
+İki kaydırıcı ve bir aç/kapat düğmesi. Sayfa yenilemeye gerek yok, ayarlar cihazlarınız arasında eşitlenir.
+
+✓ Sohbet genişliği %50–100
+✓ Ekranın %80'ine kadar mesaj kutusu
+✓ Tek tıkla aç/kapat
+✓ 26 dil · açık ve koyu tema
+✓ Hiçbir veri toplanmaz
+
+Gizlilik: Chrome'da yalnızca ayarlarınız saklanır. Sohbetleriniz asla okunmaz, toplanmaz veya gönderilmez.
+OpenAI ile bağlantılı değildir.

@@ -1,6 +1,6 @@
 # Chrome Web Store listing
 
-The short description in each language comes from `_locales/*/messages.json` (`extDesc`).
+The short description in each language comes from `_locales/*/messages.json` (`extDesc`). Paste-ready long descriptions for all 26 languages are in `store/descriptions/` (built by `node tools/make_descriptions.js`); step-by-step dashboard guide: `store/DASHBOARD.md`.
 Paste the detailed description below into the Developer Dashboard (Store listing → Description).
 
 ## English

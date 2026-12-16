@@ -1,0 +1,17 @@
+Využijte celou šířku obrazovky
+ChatGPT zobrazuje konverzace v úzkém sloupci. Rozšiřte ho pro dlouhé odpovědi, kód a tabulky.
+
+Pole zprávy, které roste s vaším promptem
+Pište dlouhé prompty pohodlně. Editor může zabrat až 80 % výšky obrazovky.
+
+Jednoduché ovládání, okamžitá změna
+Dva posuvníky a vypínač. Bez obnovení stránky, nastavení se synchronizuje mezi zařízeními.
+
+✓ Šířka chatu 50–100 %
+✓ Pole zprávy až 80 % obrazovky
+✓ Zapnutí jedním kliknutím
+✓ 26 jazyků · světlý i tmavý motiv
+✓ Žádný sběr dat
+
+Soukromí: v Chrome se ukládá jen vaše nastavení. Vaše konverzace se nikdy nečtou, neshromažďují ani neodesílají.
+Není spojeno s OpenAI.

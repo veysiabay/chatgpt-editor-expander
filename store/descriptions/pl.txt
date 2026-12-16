@@ -1,0 +1,17 @@
+Wykorzystaj całą szerokość ekranu
+ChatGPT wyświetla rozmowy w wąskiej kolumnie. Poszerz ją dla długich odpowiedzi, kodu i tabel.
+
+Pole wiadomości, które rośnie razem z promptem
+Pisz długie prompty wygodnie. Edytor może zajmować do 80% wysokości ekranu.
+
+Proste ustawienia, natychmiastowy efekt
+Dwa suwaki i przełącznik. Bez przeładowania strony, ustawienia synchronizują się między urządzeniami.
+
+✓ Szerokość czatu 50–100%
+✓ Pole wiadomości do 80% ekranu
+✓ Włączanie jednym kliknięciem
+✓ 26 języków · jasny i ciemny motyw
+✓ Brak zbierania danych
+
+Prywatność: w Chrome zapisywane są tylko Twoje ustawienia. Twoje rozmowy nigdy nie są odczytywane, zbierane ani wysyłane.
+Niepowiązane z OpenAI.

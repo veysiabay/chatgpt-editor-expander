@@ -1,0 +1,17 @@
+Use toda a largura da sua tela
+O ChatGPT mostra as conversas em uma coluna estreita. Amplie-a para respostas longas, código e tabelas.
+
+Uma caixa de mensagem que cresce com o seu prompt
+Escreva prompts longos com conforto. O editor pode crescer até 80% da altura da tela.
+
+Controles simples, mudanças na hora
+Dois controles deslizantes e um botão liga/desliga. Sem recarregar a página; as configurações sincronizam entre seus dispositivos.
+
+✓ Largura do chat 50–100%
+✓ Caixa de mensagem até 80% da tela
+✓ Liga/desliga com um clique
+✓ 26 idiomas · tema claro e escuro
+✓ Nenhum dado coletado
+
+Privacidade: apenas suas configurações são salvas no Chrome. Suas conversas nunca são lidas, coletadas ou enviadas.
+Sem afiliação com a OpenAI.

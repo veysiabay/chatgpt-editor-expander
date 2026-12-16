@@ -1,0 +1,17 @@
+Folosește toată lățimea ecranului
+ChatGPT afișează conversațiile într-o coloană îngustă. Lărgește-o pentru răspunsuri lungi, cod și tabele.
+
+O casetă de mesaj care crește odată cu promptul
+Scrie prompturi lungi comod. Editorul poate ajunge la 80% din înălțimea ecranului.
+
+Setări simple, efect imediat
+Două glisoare și un comutator. Fără reîncărcarea paginii; setările se sincronizează între dispozitive.
+
+✓ Lățimea chatului 50–100%
+✓ Casetă de mesaj până la 80% din ecran
+✓ Pornire/oprire cu un clic
+✓ 26 de limbi · temă deschisă și închisă
+✓ Nu colectează date
+
+Confidențialitate: în Chrome se salvează doar setările tale. Conversațiile tale nu sunt niciodată citite, colectate sau trimise.
+Nu este afiliat cu OpenAI.

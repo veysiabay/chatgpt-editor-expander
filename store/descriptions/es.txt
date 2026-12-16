@@ -1,0 +1,17 @@
+Aprovecha todo el ancho de tu pantalla
+ChatGPT muestra las conversaciones en una columna estrecha. Amplíala para respuestas largas, código y tablas.
+
+Un cuadro de mensaje que crece con tu prompt
+Escribe prompts largos con comodidad. El editor puede crecer hasta el 80 % de la altura de la pantalla.
+
+Controles simples, cambios al instante
+Dos controles deslizantes y un interruptor. Sin recargar la página; los ajustes se sincronizan entre tus dispositivos.
+
+✓ Ancho del chat 50–100 %
+✓ Cuadro de mensaje hasta el 80 % de la pantalla
+✓ Activar/desactivar con un clic
+✓ 26 idiomas · tema claro y oscuro
+✓ No recopila datos
+
+Privacidad: solo se guardan tus ajustes en Chrome. Tus conversaciones nunca se leen, recopilan ni envían.
+No está afiliado a OpenAI.

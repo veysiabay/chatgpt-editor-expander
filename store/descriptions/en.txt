@@ -1,0 +1,17 @@
+Use the full width of your screen
+ChatGPT keeps conversations in a narrow column. Widen it to fit long answers, code and tables.
+
+A message box that grows with your prompt
+Write long prompts comfortably. The editor can grow up to 80% of your screen height.
+
+Simple controls, instant changes
+Two sliders and an on/off switch. No page reload, settings sync across your devices.
+
+✓ Chat width 50–100%
+✓ Message box up to 80% of screen
+✓ One-click on/off
+✓ 26 languages · light & dark
+✓ No data collected
+
+Privacy: only your settings are stored in Chrome. Your conversations are never read, collected or sent.
+Not affiliated with OpenAI.

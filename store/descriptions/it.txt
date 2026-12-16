@@ -1,0 +1,17 @@
+Sfrutta tutta la larghezza dello schermo
+ChatGPT mostra le conversazioni in una colonna stretta. Allargala per risposte lunghe, codice e tabelle.
+
+Una casella di testo che cresce con il tuo prompt
+Scrivi prompt lunghi comodamente. L'editor può arrivare all'80% dell'altezza dello schermo.
+
+Controlli semplici, effetto immediato
+Due cursori e un interruttore. Nessun ricaricamento, impostazioni sincronizzate tra i dispositivi.
+
+✓ Larghezza chat 50–100%
+✓ Casella di testo fino all'80% dello schermo
+✓ Attiva/disattiva con un clic
+✓ 26 lingue · tema chiaro e scuro
+✓ Nessun dato raccolto
+
+Privacy: in Chrome vengono salvate solo le tue impostazioni. Le tue conversazioni non vengono mai lette, raccolte o inviate.
+Non affiliato a OpenAI.

@@ -1,0 +1,17 @@
+Använd hela skärmens bredd
+ChatGPT visar konversationer i en smal kolumn. Bredda den för långa svar, kod och tabeller.
+
+En meddelanderuta som växer med din prompt
+Skriv långa promptar bekvämt. Redigeraren kan växa upp till 80 % av skärmhöjden.
+
+Enkla reglage, direkt effekt
+Två reglage och en på/av-knapp. Ingen omladdning, inställningarna synkas mellan dina enheter.
+
+✓ Chattbredd 50–100 %
+✓ Meddelanderuta upp till 80 % av skärmen
+✓ På/av med ett klick
+✓ 26 språk · ljust och mörkt tema
+✓ Ingen datainsamling
+
+Integritet: endast dina inställningar sparas i Chrome. Dina konversationer läses, samlas in eller skickas aldrig.
+Inte anslutet till OpenAI.

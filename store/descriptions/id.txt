@@ -1,0 +1,17 @@
+Gunakan seluruh lebar layar Anda
+ChatGPT menampilkan percakapan dalam kolom sempit. Perlebar untuk jawaban panjang, kode, dan tabel.
+
+Kotak pesan yang ikut membesar dengan prompt Anda
+Tulis prompt panjang dengan nyaman. Editor bisa membesar hingga 80% tinggi layar.
+
+Kontrol sederhana, perubahan instan
+Dua penggeser dan satu sakelar. Tanpa memuat ulang halaman; pengaturan tersinkron di semua perangkat Anda.
+
+✓ Lebar obrolan 50–100%
+✓ Kotak pesan hingga 80% layar
+✓ Aktif/nonaktif sekali klik
+✓ 26 bahasa · tema terang & gelap
+✓ Tidak mengumpulkan data
+
+Privasi: hanya pengaturan Anda yang disimpan di Chrome. Percakapan Anda tidak pernah dibaca, dikumpulkan, atau dikirim.
+Tidak berafiliasi dengan OpenAI.

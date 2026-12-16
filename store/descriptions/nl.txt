@@ -1,0 +1,17 @@
+Gebruik de volle breedte van je scherm
+ChatGPT toont gesprekken in een smalle kolom. Maak hem breder voor lange antwoorden, code en tabellen.
+
+Een invoervak dat meegroeit met je prompt
+Schrijf lange prompts comfortabel. De editor kan groeien tot 80% van je schermhoogte.
+
+Eenvoudige bediening, direct resultaat
+Twee schuifregelaars en een aan/uit-schakelaar. Niet herladen; instellingen synchroniseren tussen je apparaten.
+
+✓ Chatbreedte 50–100%
+✓ Invoervak tot 80% van het scherm
+✓ Aan/uit met één klik
+✓ 26 talen · licht en donker
+✓ Geen gegevensverzameling
+
+Privacy: alleen je instellingen worden in Chrome opgeslagen. Je gesprekken worden nooit gelezen, verzameld of verzonden.
+Niet gelieerd aan OpenAI.

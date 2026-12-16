@@ -1,0 +1,17 @@
+Utilisez toute la largeur de votre écran
+ChatGPT affiche les conversations dans une colonne étroite. Élargissez-la pour les longues réponses, le code et les tableaux.
+
+Une zone de saisie qui grandit avec votre prompt
+Rédigez de longs prompts confortablement. L'éditeur peut atteindre 80 % de la hauteur de l'écran.
+
+Des réglages simples, un effet immédiat
+Deux curseurs et un interrupteur. Aucun rechargement, réglages synchronisés entre vos appareils.
+
+✓ Largeur du chat 50–100 %
+✓ Zone de saisie jusqu'à 80 % de l'écran
+✓ Activation en un clic
+✓ 26 langues · thème clair et sombre
+✓ Aucune donnée collectée
+
+Confidentialité : seuls vos réglages sont stockés dans Chrome. Vos conversations ne sont jamais lues, collectées ni envoyées.
+Non affilié à OpenAI.
